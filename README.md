@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hello there! 👋
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://www.linkedin.com/in/hudsonaap/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="" height="30" width="40" /></a>
+<a href="http://instagram.com/hudsonaap" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="" height="30" width="40" /></a>
+
+
 
 <!--
 **HudsonPeres/HudsonPeres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
