@@ -7,15 +7,17 @@
 const Hudson = {
   code: [Javascript, HTML, CSS, Python, Java, SQL],
   tools: ["React","Node.js","Express","MongoDB","MySQL"],
-  architecture: ["microservices", "event-driven", "client-Server Architecture"],
+  architecture: ["REST APIs", "MVC", "Component-Based"],
+  education: [
+    {
+      name: "IT Technician – Technologies & Information Systems Programming",
+      provider: "ATEC – Academia de Formação"
+    }
+   ],
   certifications: [
     {
       name: "Oracle Next Education - Backend Java",
       provider: "Oracle + Alura"
-    },
-    {
-      name: "Technical Support Certification",
-      provider: "Google"
     },
     {
       name: "Database Management Systems - MySQL",
@@ -35,7 +37,9 @@ const Hudson = {
     }
   ],
  quote: " "Don't Panic." ― Douglas Adams, The Hitchhiker’s Guide to the Galaxy"
-}
+};
+export default Hudson;
+
 ```
 
 <h3 align="center">Languages and Tools:</h3>
