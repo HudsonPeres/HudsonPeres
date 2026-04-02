@@ -1,5 +1,43 @@
 ## <a href="https://www.gautamkrishnar.com/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"></a> Hello there! I'm Hudson.
 
+<h3 align=center><img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2k3NTNxbDdheG9rMnFvbmdoamw5ZjJ4cHlqbnlubGd5bnlvaHJpNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mcsPU3SkKrYDdW3aAU/giphy.gif" width="100"> 
+  <p> A little more about me...  </h3>
+
+```javascript
+const Hudson = {
+  code: [Javascript, HTML, CSS, Python, Java, SQL],
+  tools: ["React","Node.js","Express","MongoDB","MySQL"],
+  architecture: ["microservices", "event-driven", "client-Server Architecture"],
+  certifications: [
+    {
+      name: "Oracle Next Education - Backend Java",
+      provider: "Oracle + Alura"
+    },
+    {
+      name: "Technical Support Certification",
+      provider: "Google"
+    },
+    {
+      name: "Database Management Systems - MySQL",
+      provider: "Citeforma"
+    },
+    {
+      name: "Python Fundamentals",
+      provider: "EISnt – Centro de Formação em Tecnologias"
+    },
+    {
+      name: "Java Programming Certification",
+      provider: "EISnt – Centro de Formação em Tecnologias"
+    },
+    {
+      name: "Java Programming Bootcamp",
+      provider: "DIO (Digital Innovation One)"
+    }
+  ],
+ quote: " "Don't Panic." ― Douglas Adams, The Hitchhiker’s Guide to the Galaxy"
+}
+```
+
 <h3 align="center">Languages and Tools:</h3>
 <p align="center">
   <!-- For more icons please follow  https://github.com/MikeCodesDotNET/ColoredBadges -->
