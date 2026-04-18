@@ -52,10 +52,13 @@ export default Hudson;
   <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/frameworks/react.svg" alt="react" style="vertical-align:top; margin:4px">
 </p>
 
-<h3 align="center">Connect with me:</h3>
+
+<h3 align="center">Connect with me:
+</h3>
 <p align="center">
-<a href="https://www.linkedin.com/in/hudsonaap/" target="blank"><img align="center" src="https://cdn.freebiesupply.com/logos/large/2x/linkedin-icon-logo-png-transparent.png" alt="" height="50" width="40" /></a>
-<a href="http://instagram.com/hudsonaap" target="blank"><img align="center" src="https://iconape.com/wp-content/png_logo_vector/instagram-3.png" alt="" height="50" width="40" /></a>
+<a href="https://www.linkedin.com/in/hudsonaap/" target="_blank"><img src="https://cdn.freebiesupply.com/logos/large/2x/linkedin-icon-logo-png-transparent.png" height="50"></a>&nbsp;&nbsp;
+<a href="http://instagram.com/hudsonaap" target="_blank"><img src="https://iconape.com/wp-content/png_logo_vector/instagram-3.png" height="50"></a>
+</p>
 
 
 
