@@ -5,39 +5,68 @@
 
 ```javascript
 const Hudson = {
-  code: [Javascript, HTML, CSS, Python, Java, SQL],
-  tools: ["React","Node.js","Express","MongoDB","MySQL"],
-  architecture: ["REST APIs", "MVC", "Component-Based"],
-  education: [
-    {
-      name: "IT Technician – Technologies & Information Systems Programming",
-      provider: "ATEC – Academia de Formação"
-    }
-   ],
-  certifications: [
-    {
-      name: "Oracle Next Education - Backend Java",
-      provider: "Oracle + Alura"
-    },
-    {
-      name: "Database Management Systems - MySQL",
-      provider: "Citeforma"
-    },
-    {
-      name: "Python Fundamentals",
-      provider: "EISnt – Centro de Formação em Tecnologias"
-    },
-    {
-      name: "Java Programming Certification",
-      provider: "EISnt – Centro de Formação em Tecnologias"
-    },
-    {
-      name: "Java Programming Bootcamp",
-      provider: "DIO (Digital Innovation One)"
-    }
+  name: "Hudson Alexandre Araújo Peres",
+
+  about: {
+    role: "Junior Full Stack Developer",
+    location: "Portugal 🇵🇹",
+    focus: "Building modern web applications with TypeScript, Angular, React, Go and Node.js."
+  },
+
+  stack: {
+    languages: [
+      "TypeScript",
+      "JavaScript",
+      "Go",
+      "Java",
+      "Python",
+      "SQL"
+    ],
+
+    frontend: [
+      "React",
+      "Angular",
+      "Tailwind CSS",
+      "Bootstrap"
+    ],
+
+    backend: [
+      "Node.js",
+      "Express",
+      "Go",
+      "Fiber"
+    ],
+
+    databases: [
+      "MySQL",
+      "MongoDB",
+      "Firebase"
+    ],
+
+    cloud: [
+      "AWS",
+      "Firebase"
+    ],
+
+    tools: [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Linux",
+      "Postman",
+      "VS Code"
+    ]
+  },
+
+  currentlyLearning: [
+    "Advanced TypeScript",
+    "AWS Cloud",
+    "Artificial Intelligence"
   ],
- quote: " "Don't Panic." ― Douglas Adams, The Hitchhiker’s Guide to the Galaxy"
+
+  quote: "\"Don't Panic.\" — Douglas Adams, The Hitchhiker's Guide to the Galaxy"
 };
+
 export default Hudson;
 
 ```
