@@ -14,55 +14,20 @@ const Hudson = {
   },
 
   stack: {
-    languages: [
-      "TypeScript",
-      "JavaScript",
-      "Go",
-      "Java",
-      "Python",
-      "SQL"
-    ],
+    languages: [ "TypeScript", "JavaScript","Go", "Java", "Python", "SQL"],
 
-    frontend: [
-      "React",
-      "Angular",
-      "Tailwind CSS",
-      "Bootstrap"
-    ],
+    frontend: [ "React", "Angular", "Tailwind CSS", "Bootstrap"],
 
-    backend: [
-      "Node.js",
-      "Express",
-      "Go",
-      "Fiber"
-    ],
+    backend: [ "Node.js", "Express", "Go", "Fiber"],
 
-    databases: [
-      "MySQL",
-      "MongoDB",
-      "Firebase"
-    ],
+    databases: [ "MySQL", "MongoDB", "Firebase"],
 
-    cloud: [
-      "AWS",
-      "Firebase"
-    ],
+    cloud: ["AWS", "Firebase"],
 
-    tools: [
-      "Git",
-      "GitHub",
-      "Docker",
-      "Linux",
-      "Postman",
-      "VS Code"
-    ]
+    tools: [ "Git", "GitHub", "Docker", "Linux", "Postman", "VS Code"]
   },
 
-  currentlyLearning: [
-    "Advanced TypeScript",
-    "AWS Cloud",
-    "Artificial Intelligence"
-  ],
+  currentlyLearning: [ "Advanced TypeScript", "AWS Cloud","Artificial Intelligence"],
 
   quote: "\"Don't Panic.\" — Douglas Adams, The Hitchhiker's Guide to the Galaxy"
 };
